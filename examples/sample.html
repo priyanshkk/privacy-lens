@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The Morning Brief — saved copy</title>
+  <link rel="stylesheet" href="/assets/site.css">
+
+  <!-- First-party application code: this host matches the page URL. -->
+  <script src="/assets/app.js" defer></script>
+
+  <!-- Google Analytics via Google Tag Manager. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ABC123"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-ABC123', { anonymize_ip: true });
+  </script>
+
+  <!-- Facebook pixel. -->
+  <script async src="https://connect.facebook.net/en_US/fbevents.js"></script>
+  <script>
+    fbq('init', '1234567890');
+    fbq('track', 'PageView');
+  </script>
+
+  <!-- Inline personalisation code that reads browser fingerprints. -->
+  <script>
+    var ua = navigator.userAgent;
+    var savedTheme = localStorage.getItem('theme');
+    var canvas = document.createElement('canvas');
+    var ctx = canvas.getContext('2d');
+    ctx.fillText(ua, 0, 10);
+    console.log('rendered for', ua.slice(0, 40));
+  </script>
+</head>
+<body>
+  <header><h1>The Morning Brief</h1></header>
+  <article>
+    <h2>What a privacy review of a saved page can tell you</h2>
+    <p>Even an archived copy of a newsletter page can reveal which vendors
+       receive a request when the page is opened again.</p>
+
+    <!-- Embedded video player hosted elsewhere. -->
+    <iframe src="https://player.vimeo.com/video/123456789"
+            width="640" height="360" title="Interview"></iframe>
+
+    <!-- Newsletter signup submits to an external mailing provider. -->
+    <form action="https://forms.newsletter-vendor.net/subscribe" method="post">
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </article>
+  <footer><p>&copy; 2026 The Morning Brief</p></footer>
+</body>
+</html>
